@@ -2,4 +2,7 @@
 1. Open the mesh object in Blender
 2. Delete unnecessary objects by right-clicking and selecting "Delete"
 3. Merge all objects together by shift-selecting two objects in Object Mode, then use ctrl+J in the window to merge them
-4. 
+4. Switch to Edit Mode by selecting the merged object, and typing tab in the window
+5. Select a set of vertices using shift+right-mouse click
+6. Go to Mesh->Vertices->Convex Hull in the bottom left
+7. 
