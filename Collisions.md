@@ -10,3 +10,7 @@
 # Collision Response
 See impulse based method presented in Chapter 3:
 https://people.eecs.berkeley.edu/~jfc/mirtich/thesis/mirtichThesis.pdf
+
+* Need to compute velocity of contact points: v_c = v_{cm} + \omega \cross r_{c,cm}
+* Only apply collision impulse if bodies are moving towards each other, i.e. when the inner product of v_c and the surface normal is negative
+* Apply impulse to point that penetrates most severely
