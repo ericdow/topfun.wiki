@@ -6,3 +6,7 @@
 5. Select all the vertices using A
 6. Go to Mesh->Vertices->Convex Hull in the bottom left
 7. Delete vertices and repeat until happy
+
+# Collision Response
+See impulse based method presented in Chapter 3:
+https://people.eecs.berkeley.edu/~jfc/mirtich/thesis/mirtichThesis.pdf
