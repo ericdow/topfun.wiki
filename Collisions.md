@@ -10,6 +10,7 @@
 # Collision Response
 See impulse based method presented in Chapter 3:
 https://people.eecs.berkeley.edu/~jfc/mirtich/thesis/mirtichThesis.pdf
+
 Wikipedia article with simple model:
 https://en.wikipedia.org/wiki/Collision_response#Impulse-Based_Reaction_Model
 
